@@ -1,0 +1,64 @@
+.logo {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.search-bar {
+    width: 90%;
+    max-width: 325px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid #dfe1e5;
+    padding-bottom: 8px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 8px;
+    border-radius: 24px;
+}
+.main {
+    margin-top: 100px;
+}
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+.search-bar:focus {
+    border-color: #747476;
+    outline: none;
+}
+.search-bar:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+}
+.search-button:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+}
+.lucky-button:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+}
+.search-button {
+    font-size: 14px;
+    border: none;
+    background: #dfe1e5;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.lucky-button {
+    font-size: 14px;
+    border: none;
+    background: #dfe1e5;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
